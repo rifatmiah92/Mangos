@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom palette from user fruit/farm harvest image */
+  --color-warm-bg: #faf5e6;         /* Soft warm organic cream/beige background */
+  --color-warm-card: #fffdf9;       /* Lighter golden eggshell for pop cards */
+  --color-brand-green: #233e1c;     /* Deep forest olive green */
+  --color-brand-terracotta: #9a2b16; /* Terracotta/burnt red from image */
+  --color-brand-tan: #e8ddc5;       /* Warm sand divider border */
+  --color-brand-amber: #e68d19;     /* Harvest golden orange/yellow logo */
+  --color-brand-dark: #352b22;      /* Deep chocolate dark anthracite text */
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-warm-bg);
+  color: var(--color-brand-dark);
+  overflow-x: hidden;
+  letter-spacing: -0.01em;
+}
+
+/* Custom fade transitions and scroll animations */
+.animate-in {
+  animation-duration: 400ms;
+  animation-fill-mode: both;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes zoom-in-95 {
+  from { transform: scale(0.95); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.fade-in {
+  animation-name: fade-in;
+}
+
+.zoom-in-95 {
+  animation-name: zoom-in-95;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Mango E-Commerce Landing Page",
+  "description": "A responsive single-product landing page and checkout system for premium mangoes featuring dynamic order summaries, billing forms, and highly polished visual elements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
